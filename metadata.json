@@ -1,3 +1,6 @@
+// Copyright James Burvel O’Callaghan III
+// President Citibank Demo Business Inc.
+
 {
   "name": "Modern Treasury Payment Flow",
   "description": "An application to demonstrate embedding the Modern Treasury payment UI.",
